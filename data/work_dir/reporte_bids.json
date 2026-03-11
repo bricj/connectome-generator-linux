@@ -1,0 +1,1143 @@
+{
+  "CONDFT001": {
+    "sub_id": "001",
+    "carpeta_original": "CONDFT001",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT001\\CONDFT001_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT001\\CONDFT001_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT001\\CONDFT001_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT001\\CONDFT001_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT003": {
+    "sub_id": "003",
+    "carpeta_original": "CONDFT003",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT003\\patient3_1101.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT003\\patient3_1001.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT003\\patient3_1001.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT003\\patient3_1001.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT004": {
+    "sub_id": "004",
+    "carpeta_original": "CONDFT004",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT004\\CONDFT004_1.3.46.670589.11.34262.5.0.5224.2013051111421110452_901.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT004\\CONDFT004_1.3.46.670589.11.34262.5.0.5224.2013051111500229453_1001.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT004\\CONDFT004_1.3.46.670589.11.34262.5.0.5224.2013051111500229453_1001.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT004\\CONDFT004_1.3.46.670589.11.34262.5.0.5224.2013051111500229453_1001.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT008": {
+    "sub_id": "008",
+    "carpeta_original": "CONDFT008",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT008\\CONDFT008_dicom_anonymized_1001.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT008\\CONDFT008_dicom_anonymized_1101.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT008\\CONDFT008_dicom_anonymized_1101.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT008\\CONDFT008_dicom_anonymized_1101.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT009": {
+    "sub_id": "009",
+    "carpeta_original": "CONDFT009",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT009\\CONDFT009_1.3.46.670589.11.34262.5.0.5940.2013071717154581323_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT009\\CONDFT009_1.3.46.670589.11.34262.5.0.916.2013071717001401386_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT009\\CONDFT009_1.3.46.670589.11.34262.5.0.916.2013071717001401386_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT009\\CONDFT009_1.3.46.670589.11.34262.5.0.916.2013071717001401386_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT006": {
+    "sub_id": "006",
+    "carpeta_original": "CONDFT006",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT006\\CONDFT006_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT006\\CONDFT006_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT006\\CONDFT006_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT011": {
+    "sub_id": "011",
+    "carpeta_original": "CONDFT011",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT011\\CONDFT011_1.3.46.670589.11.34262.5.0.5756.2013073015141851771_504.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT011\\CONDFT011_1.3.46.670589.11.34262.5.0.8268.2013073015310523052_1001.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT011\\CONDFT011_1.3.46.670589.11.34262.5.0.8268.2013073015310523052_1001.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT011\\CONDFT011_1.3.46.670589.11.34262.5.0.8268.2013073015310523052_1001.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT012": {
+    "sub_id": "012",
+    "carpeta_original": "CONDFT012",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT012\\CONDFT012_1.3.46.670589.11.34262.5.0.5396.2013072317373345856_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT012\\CONDFT012_1.3.46.670589.11.34262.5.0.8660.2013072317215800275_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT012\\CONDFT012_1.3.46.670589.11.34262.5.0.8660.2013072317215800275_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT012\\CONDFT012_1.3.46.670589.11.34262.5.0.8660.2013072317215800275_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT013": {
+    "sub_id": "013",
+    "carpeta_original": "CONDFT013",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT013\\CONDFT013_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT013\\CONDFT013_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT013\\CONDFT013_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT013\\CONDFT013_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT014": {
+    "sub_id": "014",
+    "carpeta_original": "CONDFT014",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT014\\CONDFT014_1.3.46.670589.11.34262.5.0.4252.2013051808490893102_504.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT014\\CONDFT014_1.3.46.670589.11.34262.5.0.8408.2013051808484156531_601.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT014\\CONDFT014_1.3.46.670589.11.34262.5.0.8408.2013051808484156531_601.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT014\\CONDFT014_1.3.46.670589.11.34262.5.0.8408.2013051808484156531_601.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT016": {
+    "sub_id": "016",
+    "carpeta_original": "CONDFT016",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT016\\CONDFT016_1.3.46.670589.11.34262.5.0.5480.2013071617283356582_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT016\\CONDFT016_1.3.46.670589.11.34262.5.0.7772.2013071617124453611_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT016\\CONDFT016_1.3.46.670589.11.34262.5.0.7772.2013071617124453611_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT016\\CONDFT016_1.3.46.670589.11.34262.5.0.7772.2013071617124453611_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT017": {
+    "sub_id": "017",
+    "carpeta_original": "CONDFT017",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT017\\CONDFT017_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT017\\CONDFT017_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT017\\CONDFT017_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT017\\CONDFT017_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT021": {
+    "sub_id": "021",
+    "carpeta_original": "CONDFT021",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT021\\CONDFT021_dicom_anonymized_1001.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT021\\CONDFT021_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT021\\CONDFT021_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT021\\CONDFT021_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT023": {
+    "sub_id": "023",
+    "carpeta_original": "CONDFT023",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT023\\CONDFT023_dicom_anonymized_1001.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT023\\CONDFT023_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT023\\CONDFT023_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT023\\CONDFT023_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT024": {
+    "sub_id": "024",
+    "carpeta_original": "CONDFT024",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT024\\CONDFT024_dicom_anonymized_1101.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT024\\CONDFT024_dicom_anonymized_1301.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT024\\CONDFT024_dicom_anonymized_1301.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT024\\CONDFT024_dicom_anonymized_1301.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT025": {
+    "sub_id": "025",
+    "carpeta_original": "CONDFT025",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT025\\CONDFT025_1.3.46.670589.11.34262.5.0.5980.2013091616192037601_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT025\\CONDFT025_1.3.46.670589.11.34262.5.0.6688.2013091616030929770_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT025\\CONDFT025_1.3.46.670589.11.34262.5.0.6688.2013091616030929770_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT025\\CONDFT025_1.3.46.670589.11.34262.5.0.6688.2013091616030929770_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT028": {
+    "sub_id": "028",
+    "carpeta_original": "CONDFT028",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT028\\CONDFT028_dicom_anonymized_1001.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT028\\CONDFT028_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT028\\CONDFT028_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT028\\CONDFT028_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT030": {
+    "sub_id": "030",
+    "carpeta_original": "CONDFT030",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT030\\CONDFT030_dicom_anonymized_1001.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT030\\CONDFT030_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT030\\CONDFT030_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT030\\CONDFT030_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONDFT033": {
+    "sub_id": "033",
+    "carpeta_original": "CONDFT033",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT033\\CONDFT033_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT033\\CONDFT033_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT033\\CONDFT033_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONDFT033\\CONDFT033_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "CONTAB002": {
+    "sub_id": "002",
+    "carpeta_original": "CONTAB002",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONTAB002\\CONTAB002_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONTAB002\\CONTAB002_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONTAB002\\CONTAB002_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\CONTAB002\\CONTAB002_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00006": {
+    "sub_id": "00006",
+    "carpeta_original": "DFT00006",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00006\\DFT00006_dicom_anonymized_701.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00006\\DFT00006_dicom_anonymized_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00006\\DFT00006_dicom_anonymized_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00006\\DFT00006_dicom_anonymized_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00013": {
+    "sub_id": "00013",
+    "carpeta_original": "DFT00013",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00013\\DFT00013_1.3.46.670589.11.34262.5.0.1752.2012111316285385704_1301.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00013\\DFT00013_1.3.46.670589.11.34262.5.0.1752.2012111316334035844_1401.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00013\\DFT00013_1.3.46.670589.11.34262.5.0.1752.2012111316334035844_1401.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00013\\DFT00013_1.3.46.670589.11.34262.5.0.1752.2012111316334035844_1401.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00014": {
+    "sub_id": "00014",
+    "carpeta_original": "DFT00014",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00014\\DFT00014_1.3.46.670589.11.34262.5.0.4520.2013053116293401356_801.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00014\\DFT00014_1.3.46.670589.11.34262.5.0.4520.2013053116374439526_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00014\\DFT00014_1.3.46.670589.11.34262.5.0.4520.2013053116374439526_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00014\\DFT00014_1.3.46.670589.11.34262.5.0.4520.2013053116374439526_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00020": {
+    "sub_id": "00020",
+    "carpeta_original": "DFT00020",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00020\\DFT00020_1.3.46.670589.11.34262.5.0.8020.2013051516464609865_501.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00020\\DFT00020_1.3.46.670589.11.34262.5.0.8020.2013051516543725882_601.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00020\\DFT00020_1.3.46.670589.11.34262.5.0.8020.2013051516543725882_601.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00020\\DFT00020_1.3.46.670589.11.34262.5.0.8020.2013051516543725882_601.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00022": {
+    "sub_id": "00022",
+    "carpeta_original": "DFT00022",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00022\\DFT00022_1.3.46.670589.11.34262.5.0.5184.2012121507261000102_804.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00022\\DFT00022_1.3.46.670589.11.34262.5.0.5872.2012121507095317176_701.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00022\\DFT00022_1.3.46.670589.11.34262.5.0.5872.2012121507095317176_701.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00022\\DFT00022_1.3.46.670589.11.34262.5.0.5872.2012121507095317176_701.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00024": {
+    "sub_id": "00024",
+    "carpeta_original": "DFT00024",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00024\\DFT00024_1.3.46.670589.11.34262.5.0.5352.2012121720483585649_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00024\\DFT00024_1.3.46.670589.11.34262.5.0.5472.2012121720320973167_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00024\\DFT00024_1.3.46.670589.11.34262.5.0.5472.2012121720320973167_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00024\\DFT00024_1.3.46.670589.11.34262.5.0.5472.2012121720320973167_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00028": {
+    "sub_id": "00028",
+    "carpeta_original": "DFT00028",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00028\\DFT00028_1.3.46.670589.11.34262.5.0.4544.2013070215411706752_801.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00028\\DFT00028_1.3.46.670589.11.34262.5.0.4544.2013070215490795769_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00028\\DFT00028_1.3.46.670589.11.34262.5.0.4544.2013070215490795769_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00028\\DFT00028_1.3.46.670589.11.34262.5.0.4544.2013070215490795769_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00029": {
+    "sub_id": "00029",
+    "carpeta_original": "DFT00029",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00029\\DFT00029_1.3.46.670589.11.34262.5.0.5240.2013052816435745922_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00029\\DFT00029_1.3.46.670589.11.34262.5.0.7236.2013052816272543981_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00029\\DFT00029_1.3.46.670589.11.34262.5.0.7236.2013052816272543981_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00029\\DFT00029_1.3.46.670589.11.34262.5.0.7236.2013052816272543981_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00030": {
+    "sub_id": "00030",
+    "carpeta_original": "DFT00030",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00030\\DFT00030_1.3.46.670589.11.34262.5.0.5144.2013062815401668669_404.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00030\\DFT00030_1.3.46.670589.11.34262.5.0.6948.2013062816054189226_1001.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00030\\DFT00030_1.3.46.670589.11.34262.5.0.6948.2013062816054189226_1001.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00030\\DFT00030_1.3.46.670589.11.34262.5.0.6948.2013062816054189226_1001.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00031": {
+    "sub_id": "00031",
+    "carpeta_original": "DFT00031",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00031\\DFT00031_1.3.46.670589.11.34262.5.0.5384.2013042418123771782_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00031\\DFT00031_1.3.46.670589.11.34262.5.0.7204.2013042417561584836_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00031\\DFT00031_1.3.46.670589.11.34262.5.0.7204.2013042417561584836_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00031\\DFT00031_1.3.46.670589.11.34262.5.0.7204.2013042417561584836_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00033": {
+    "sub_id": "00033",
+    "carpeta_original": "DFT00033",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00033\\DFT00033_dicom_anonymized_801.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00033\\DFT00033_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00033\\DFT00033_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00033\\DFT00033_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00035": {
+    "sub_id": "00035",
+    "carpeta_original": "DFT00035",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00035\\DFT00035_1.3.46.670589.11.34262.5.0.5376.2013041716122057746_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00035\\DFT00035_1.3.46.670589.11.34262.5.0.5888.2013041715555170018_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00035\\DFT00035_1.3.46.670589.11.34262.5.0.5888.2013041715555170018_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00035\\DFT00035_1.3.46.670589.11.34262.5.0.5888.2013041715555170018_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00041": {
+    "sub_id": "00041",
+    "carpeta_original": "DFT00041",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00041\\DFT00041_1.3.46.670589.11.34262.5.0.5480.2013071616314532329_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00041\\DFT00041_1.3.46.670589.11.34262.5.0.7772.2013071616151382734_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00041\\DFT00041_1.3.46.670589.11.34262.5.0.7772.2013071616151382734_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00041\\DFT00041_1.3.46.670589.11.34262.5.0.7772.2013071616151382734_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00048": {
+    "sub_id": "00048",
+    "carpeta_original": "DFT00048",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00048\\DFT00048_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00048\\DFT00048_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00048\\DFT00048_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00048\\DFT00048_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00051": {
+    "sub_id": "00051",
+    "carpeta_original": "DFT00051",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00051\\DFT00051_dicom_anonymized_1001.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00051\\DFT00051_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00051\\DFT00051_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00051\\DFT00051_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00056": {
+    "sub_id": "00056",
+    "carpeta_original": "DFT00056",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00056\\DFT00056_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00056\\DFT00056_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00056\\DFT00056_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00056\\DFT00056_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00059": {
+    "sub_id": "00059",
+    "carpeta_original": "DFT00059",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00059\\DFT00059_1.3.46.670589.11.34262.5.0.5808.2013072917134032214_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00059\\DFT00059_1.3.46.670589.11.34262.5.0.7940.2013072916581053519_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00059\\DFT00059_1.3.46.670589.11.34262.5.0.7940.2013072916581053519_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00059\\DFT00059_1.3.46.670589.11.34262.5.0.7940.2013072916581053519_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00062": {
+    "sub_id": "00062",
+    "carpeta_original": "DFT00062",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00062\\DFT00062_1.3.46.670589.11.34262.5.0.5328.2013090216582428855_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00062\\DFT00062_1.3.46.670589.11.34262.5.0.6700.2013090216421571319_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00062\\DFT00062_1.3.46.670589.11.34262.5.0.6700.2013090216421571319_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00062\\DFT00062_1.3.46.670589.11.34262.5.0.6700.2013090216421571319_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00069": {
+    "sub_id": "00069",
+    "carpeta_original": "DFT00069",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00069\\DFT00069_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00069\\DFT00069_dicom_anonymized_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00069\\DFT00069_dicom_anonymized_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00069\\DFT00069_dicom_anonymized_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00071_2": {
+    "sub_id": "00071",
+    "carpeta_original": "DFT00071_2",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00071_2\\DFT00071_2_dicom_anonymized_1201.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00071_2\\DFT00071_2_dicom_anonymized_601.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00071_2\\DFT00071_2_dicom_anonymized_601.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00071_2\\DFT00071_2_dicom_anonymized_601.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00072": {
+    "sub_id": "00072",
+    "carpeta_original": "DFT00072",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00072\\DFT00072_dicom_anonymized_1004.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00072\\DFT00072_dicom_anonymized_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00072\\DFT00072_dicom_anonymized_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00072\\DFT00072_dicom_anonymized_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00073": {
+    "sub_id": "00073",
+    "carpeta_original": "DFT00073",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00073\\DFT00073_dicom_anonymized_301.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00073\\DFT00073_dicom_anonymized_501.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00073\\DFT00073_dicom_anonymized_501.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00073\\DFT00073_dicom_anonymized_501.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT00082": {
+    "sub_id": "00082",
+    "carpeta_original": "DFT00082",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00082\\DFT00082_dicom_anonymized_501.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00082\\DFT00082_dicom_anonymized_601.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00082\\DFT00082_dicom_anonymized_601.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT00082\\DFT00082_dicom_anonymized_601.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG004": {
+    "sub_id": "004",
+    "carpeta_original": "FOG004",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG004\\FOG004_1.3.46.670589.11.34262.5.0.5756.2013073015141851771_504.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG004\\FOG004_1.3.46.670589.11.34262.5.0.8268.2013073015310523052_1001.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG004\\FOG004_1.3.46.670589.11.34262.5.0.8268.2013073015310523052_1001.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG004\\FOG004_1.3.46.670589.11.34262.5.0.8268.2013073015310523052_1001.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG058": {
+    "sub_id": "058",
+    "carpeta_original": "FOG058",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG058\\FOG058_1.3.46.670589.11.34262.5.0.5848.2016070813243514756_602.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG058\\FOG058_1.3.46.670589.11.34262.5.0.6784.2016070813291382707_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG058\\FOG058_1.3.46.670589.11.34262.5.0.6784.2016070813291382707_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG058\\FOG058_1.3.46.670589.11.34262.5.0.6784.2016070813291382707_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG074": {
+    "sub_id": "074",
+    "carpeta_original": "FOG074",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG074\\FOG074_1.3.46.670589.11.34262.5.0.3200.2017032920402412977_504.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG074\\FOG074_1.3.46.670589.11.34262.5.0.8328.2017032920491878366_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG074\\FOG074_1.3.46.670589.11.34262.5.0.8328.2017032920491878366_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG074\\FOG074_1.3.46.670589.11.34262.5.0.8328.2017032920491878366_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG098": {
+    "sub_id": "098",
+    "carpeta_original": "FOG098",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG098\\FOG098_1.3.46.670589.11.34262.5.0.5496.2017041220123034880_504.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG098\\FOG098_1.3.46.670589.11.34262.5.0.9148.2017041220214345867_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG098\\FOG098_1.3.46.670589.11.34262.5.0.9148.2017041220214345867_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG098\\FOG098_1.3.46.670589.11.34262.5.0.9148.2017041220214345867_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG099": {
+    "sub_id": "099",
+    "carpeta_original": "FOG099",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG099\\FOG099_1.3.46.670589.11.34262.5.0.4380.2017052417021330751_602.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG099\\FOG099_1.3.46.670589.11.34262.5.0.5816.2017052417065227104_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG099\\FOG099_1.3.46.670589.11.34262.5.0.5816.2017052417065227104_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG099\\FOG099_1.3.46.670589.11.34262.5.0.5816.2017052417065227104_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG117": {
+    "sub_id": "117",
+    "carpeta_original": "FOG117",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG117\\FOG117_dicom_anonymized_501.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG117\\FOG117_dicom_anonymized_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG117\\FOG117_dicom_anonymized_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG117\\FOG117_dicom_anonymized_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG121": {
+    "sub_id": "121",
+    "carpeta_original": "FOG121",
+    "estado": "COMPLETO",
+    "archivos": [
+      {
+        "tipo": "T1",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG121\\FOG121_1.3.46.670589.11.34262.5.0.4432.2017092218251148674_501.nii.gz",
+        "ok": true
+      },
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG121\\FOG121_1.3.46.670589.11.34262.5.0.4432.2017092218411443214_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG121\\FOG121_1.3.46.670589.11.34262.5.0.4432.2017092218411443214_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG121\\FOG121_1.3.46.670589.11.34262.5.0.4432.2017092218411443214_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "DFT50004": {
+    "sub_id": "50004",
+    "carpeta_original": "DFT50004",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT50004\\DFT50004_dicom_anonymized_701.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT50004\\DFT50004_dicom_anonymized_701.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\DFT50004\\DFT50004_dicom_anonymized_701.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG025": {
+    "sub_id": "025",
+    "carpeta_original": "FOG025",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG025\\FOG025_dicom_anonymized_601.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG025\\FOG025_dicom_anonymized_601.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG025\\FOG025_dicom_anonymized_601.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG054": {
+    "sub_id": "054",
+    "carpeta_original": "FOG054",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG054\\FOG054_1.3.46.670589.11.34262.5.0.6752.2016062914143562175_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG054\\FOG054_1.3.46.670589.11.34262.5.0.6752.2016062914143562175_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG054\\FOG054_1.3.46.670589.11.34262.5.0.6752.2016062914143562175_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG067": {
+    "sub_id": "067",
+    "carpeta_original": "FOG067",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG067\\FOG067_1.3.46.670589.11.34262.5.0.6844.2016071913595942174_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG067\\FOG067_1.3.46.670589.11.34262.5.0.6844.2016071913595942174_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG067\\FOG067_1.3.46.670589.11.34262.5.0.6844.2016071913595942174_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG077": {
+    "sub_id": "077",
+    "carpeta_original": "FOG077",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG077\\FOG077_1.3.46.670589.11.34262.5.0.3912.2017021420071946876_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG077\\FOG077_1.3.46.670589.11.34262.5.0.3912.2017021420071946876_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG077\\FOG077_1.3.46.670589.11.34262.5.0.3912.2017021420071946876_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG082": {
+    "sub_id": "082",
+    "carpeta_original": "FOG082",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG082\\FOG082_1.3.46.670589.11.34262.5.0.3852.2017032220182503672_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG082\\FOG082_1.3.46.670589.11.34262.5.0.3852.2017032220182503672_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG082\\FOG082_1.3.46.670589.11.34262.5.0.3852.2017032220182503672_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG095": {
+    "sub_id": "095",
+    "carpeta_original": "FOG095",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG095\\FOG095_1.3.46.670589.11.34262.5.0.8660.2017041118501462105_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG095\\FOG095_1.3.46.670589.11.34262.5.0.8660.2017041118501462105_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG095\\FOG095_1.3.46.670589.11.34262.5.0.8660.2017041118501462105_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG096": {
+    "sub_id": "096",
+    "carpeta_original": "FOG096",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG096\\FOG096_1.3.46.670589.11.34262.5.0.8660.2017041120465643336_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG096\\FOG096_1.3.46.670589.11.34262.5.0.8660.2017041120465643336_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG096\\FOG096_1.3.46.670589.11.34262.5.0.8660.2017041120465643336_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG097": {
+    "sub_id": "097",
+    "carpeta_original": "FOG097",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG097\\FOG097_1.3.46.670589.11.34262.5.0.9148.2017041214063471163_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG097\\FOG097_1.3.46.670589.11.34262.5.0.9148.2017041214063471163_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG097\\FOG097_1.3.46.670589.11.34262.5.0.9148.2017041214063471163_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG101": {
+    "sub_id": "101",
+    "carpeta_original": "FOG101",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG101\\FOG101_1.3.46.670589.11.34262.5.0.8128.2017052613341456808_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG101\\FOG101_1.3.46.670589.11.34262.5.0.8128.2017052613341456808_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG101\\FOG101_1.3.46.670589.11.34262.5.0.8128.2017052613341456808_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG102": {
+    "sub_id": "102",
+    "carpeta_original": "FOG102",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG102\\FOG102_1.3.46.670589.11.34262.5.0.1772.2017052714490579538_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG102\\FOG102_1.3.46.670589.11.34262.5.0.1772.2017052714490579538_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG102\\FOG102_1.3.46.670589.11.34262.5.0.1772.2017052714490579538_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG111": {
+    "sub_id": "111",
+    "carpeta_original": "FOG111",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG111\\FOG111_1.3.46.670589.11.34262.5.0.2808.2017053117370641233_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG111\\FOG111_1.3.46.670589.11.34262.5.0.2808.2017053117370641233_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG111\\FOG111_1.3.46.670589.11.34262.5.0.2808.2017053117370641233_801.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG115": {
+    "sub_id": "115",
+    "carpeta_original": "FOG115",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG115\\FOG115_1.3.46.670589.11.34262.5.0.4412.2017070720161945196_901.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG115\\FOG115_1.3.46.670589.11.34262.5.0.4412.2017070720161945196_901.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG115\\FOG115_1.3.46.670589.11.34262.5.0.4412.2017070720161945196_901.bvec",
+        "ok": true
+      }
+    ]
+  },
+  "FOG116": {
+    "sub_id": "116",
+    "carpeta_original": "FOG116",
+    "estado": "PARCIAL",
+    "archivos": [
+      {
+        "tipo": "DWI",
+        "nifti": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG116\\FOG116_1.3.46.670589.11.34262.5.0.8912.2017072210561281170_801.nii.gz",
+        "bval": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG116\\FOG116_1.3.46.670589.11.34262.5.0.8912.2017072210561281170_801.bval",
+        "bvec": "C:\\Users\\Sebastian\\Documents\\PUJ\\connectome-generator\\data\\raw\\FOG116\\FOG116_1.3.46.670589.11.34262.5.0.8912.2017072210561281170_801.bvec",
+        "ok": true
+      }
+    ]
+  }
+}

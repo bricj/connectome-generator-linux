@@ -1,0 +1,58 @@
+# Entornos virtuales
+venv/
+.env/
+.venv/
+connectome-gen/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos de entorno
+.env
+.env.*
+
+# Logs
+*.log
+
+# Datos grandes
+#data/
+datasets/
+results/
+data/work_dir/reportes_por_sujeto
+*.png
+
+# Script deprecados
+scripts/02_preprocess_dwi.sh
+scripts/02b_eddy.sh
+scripts/02c_postproc.sh
+scripts/03_tractography.sh
+scripts/04_register_atlas.sh
+scripts/04b_connectome.sh
+scripts/05_gnn_analysis.ipynb
+scripts/pipeline_preprocess_streamlines_v0.py
+scripts/pipeline_preprocess_streamlines_v0.1-Ejecutada-NovedadNombres.py
+scripts/pipeline_preprocess_streamlines_v0.2-AjusteNombres.py
+scripts/pipeline_preprocess_streamlines_v1-replica_jupyter.py
+
+# Modelos
+models/
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Docker
+*.tar

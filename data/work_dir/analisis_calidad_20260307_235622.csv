@@ -1,0 +1,63 @@
+﻿sub_id,estado,score_dwi,score_t1,categoria_dwi,serie_desc_dwi,serie_desc_t1,tiene_nifti_dwi,tiene_bval,tiene_bvec,tiene_nifti_t1,archivos_dwi_completos,nifti_dwi_existe_disco,bval_existe_disco,bvec_existe_disco,nifti_t1_existe_disco,apto_tractografia,n_problemas,problemas,ultima_actualizacion
+001,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:04:25.480232
+003,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:04:25.513007
+008,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:04:25.608754
+009,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:04:25.674668
+011,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:22.391740
+012,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:22.490073
+013,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:22.638708
+014,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:22.769496
+016,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:22.886638
+017,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:22.983349
+021,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.076577
+023,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.176044
+024,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.274218
+028,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.473918
+030,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.578685
+033,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.677803
+002,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.772817
+00006,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.876257
+00013,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:23.974921
+00014,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.063695
+00020,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.153320
+00022,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.244406
+00024,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.325316
+00028,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.422310
+00029,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.521472
+00030,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.617973
+00031,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.722291
+00033,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.826118
+00035,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:24.937807
+00041,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.039716
+00048,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.153691
+00051,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.268455
+00056,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.367814
+00059,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.477362
+00062,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.588718
+00069,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.701118
+00071,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.818203
+00072,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:25.919750
+00073,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,MPRAGEmodified,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.027854
+00082,COMPLETO,6,9.0,ACEPTABLE,DTI_high_iso,MPRAGEmodified SENSE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.141154
+004,COMPLETO,8,9.0,EXCELENTE,DTI_high_iso,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.251015
+058,COMPLETO,4,9.0,MARGINAL,DTI,AXIALES 1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.392752
+074,COMPLETO,4,9.0,MARGINAL,DTI,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.508470
+098,COMPLETO,4,9.0,MARGINAL,DTI,AXIAL T1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.632636
+099,COMPLETO,6,9.0,ACEPTABLE,DTI,AXIALES 1,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.767599
+117,COMPLETO,6,9.0,ACEPTABLE,DTI,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.872629
+121,COMPLETO,6,9.0,ACEPTABLE,DTI,T1W3D_TFE,True,True,True,True,True,True,True,True,True,True,0,ninguno,2026-03-07T22:50:26.976871
+006,PARCIAL,6,,ACEPTABLE,DTI_high_iso,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:27.138429
+50004,PARCIAL,6,,ACEPTABLE,DTI_high_iso,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:27.265665
+025,PARCIAL,6,,ACEPTABLE,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:27.419413
+054,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:27.619511
+067,PARCIAL,6,,ACEPTABLE,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:27.746387
+077,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:27.915705
+082,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:28.025766
+095,PARCIAL,6,,ACEPTABLE,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:28.220181
+096,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:28.335598
+097,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:28.540139
+101,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:28.781224
+102,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:28.961006
+111,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:29.058481
+115,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:29.162281
+116,PARCIAL,4,,MARGINAL,DTI,,True,True,True,False,True,True,True,True,False,True,1,SIN NIfTI T1,2026-03-07T22:50:29.257231

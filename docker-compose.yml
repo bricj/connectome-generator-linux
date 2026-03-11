@@ -1,0 +1,60 @@
+services:
+
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: connectome-generator
+    ports:
+      - "8889:8888"
+    volumes:
+      - ./data:/data
+      - ./results:/results
+      - ./scripts:/scripts
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
+    command: >
+      jupyter lab --ip=0.0.0.0 --allow-root --no-browser
+      --NotebookApp.token='' --port=8888
+
+  mrtrix3:
+    image: mrtrix3/mrtrix3:latest
+    container_name: connectome-mrtrix3
+    volumes:
+      - ./data:/data
+      - ./results:/results
+      - ./scripts:/scripts
+    entrypoint: ["bash"]
+    stdin_open: true
+    tty: true
+    profiles:
+      - tools
+
+  fsl:
+    build:
+      context: .
+      dockerfile: Dockerfile.fsl
+    image: fsl-cpu:6.0.7.8
+    container_name: connectome-fsl
+    volumes:
+      - ./data:/data
+      - ./results:/results
+      - ./scripts:/scripts
+    entrypoint: ["/neurodocker/startup.sh"]
+    stdin_open: true
+    tty: true
+    profiles:
+      - tools
+
+  ants:
+    image: antsx/ants:latest
+    container_name: connectome-ants
+    volumes:
+      - ./data:/data
+      - ./results:/results
+      - ./scripts:/scripts
+    entrypoint: ["bash"]
+    stdin_open: true
+    tty: true
+    profiles:
+      - tools
